@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>우정사업본부 | 사람과 마음을 잇는 따뜻한 동행</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 상단 안내 바 -->
+  <div class="gov-banner">
+    <div class="container gov-banner-inner">
+      <span class="gov-badge">대한민국 우정사업본부</span>
+      <span>오늘도 전국 골목골목, 국민의 일상에 따뜻한 안부를 전합니다.</span>
+    </div>
+  </div>
+
+  <!-- 헤더 -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="우정사업본부 홈">
+        <span class="logo-mark">POST</span>
+        <div class="logo-text">
+          <strong>우정사업본부</strong>
+          <span>사람을 잇는 우체국</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#story">집배원 이야기</a>
+        <a href="#services">주요 업무</a>
+        <a href="#public-value">따뜻한 동행</a>
+        <a href="#faq">자주 묻는 질문</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline" id="openTrackingBtn">등기·택배 조회</button>
+        <button type="button" class="btn btn-primary" id="openFindPostBtn">우리 동네 우체국</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 히어로 섹션: 웃는 집배원 중심 -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">☀️ 오늘도 반가운 발걸음</span>
+          <h1>
+            택배 상자 하나에도<br />
+            <span class="highlight">사람의 온기</span>를 담아 전합니다
+          </h1>
+          <p class="hero-desc">
+            비 오는 날에도, 눈 오는 날에도 우리 동네 골목길을 지키는 집배원처럼.
+            우정사업본부는 <strong>우편</strong>, <strong>예금</strong>, <strong>보험</strong>으로
+            국민의 가장 가까운 곳에서 든든한 이웃이 되어드립니다.
+          </p>
+
+          <!-- 빠른 등기·택배 조회 바 -->
+          <div class="quick-card">
+            <div class="quick-card-header">
+              <h2>빠른 등기·택배 조회</h2>
+              <span class="badge-live">마음 배달 중</span>
+            </div>
+            <form id="quickTrackForm" class="track-form">
+              <input
+                type="text"
+                id="quickTrackInput"
+                placeholder="등기번호 13자리를 입력해 주세요"
+                maxlength="13"
+                aria-label="등기번호 입력"
+              />
+              <button type="submit" class="btn btn-primary">조회하기</button>
+            </form>
+            <div class="sample-chips">
+              <span>예시 번호:</span>
+              <button type="button" class="chip" data-track="1102345678901">1102345678901</button>
+              <button type="button" class="chip" data-track="6098765432109">6098765432109</button>
+            </div>
+            <div id="quickTrackResult" class="track-result hidden" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <!-- 웃는 집배원 이미지 카드 -->
+        <div class="hero-photo-wrap">
+          <div class="hero-photo-card">
+            <img
+              src="postman-hero.jpg"
+              alt="따뜻한 햇살 아래 환하게 웃으며 택배 상자를 들고 있는 우체국 집배원"
+              class="hero-photo"
+            />
+            <div class="photo-caption">
+              <span class="caption-badge">이웃의 미소</span>
+              <p>“오늘도 소중한 마음, 안전하게 전해드릴게요!”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 사람냄새 나는 집배원 이야기 -->
+    <section id="story" class="section story-section">
+      <div class="container">
+        <div class="story-box">
+          <div class="story-text">
+            <span class="section-tag">HUMAN STORY</span>
+            <h2>골목길마다 피어나는 따뜻한 안부</h2>
+            <p>
+              우체국 집배원은 단순히 우편물만 전달하지 않습니다. 홀로 계신 어르신의 문 앞에
+              우유가 쌓여 있지는 않은지 살피고, 도움이 필요한 이웃에게 복지 안내를 전하는
+              <strong>우리 동네 가장 믿음직한 이웃</strong>입니다.
+            </p>
+          </div>
+          <div class="story-quotes">
+            <div class="quote-card">
+              <p>“멀리 사는 딸이 보낸 택배를 집배원 아저씨가 웃으며 건네줄 때마다 명절 같은 기분이 들어요.”</p>
+              <span>— 충남 공주시 어르신</span>
+            </div>
+            <div class="quote-card">
+              <p>“눈이 많이 온 날에도 미끄러지지 않게 조심하라며 손수 문 앞까지 놓아주셔서 감사했습니다.”</p>
+              <span>— 서울 마포구 주민</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3대 핵심 업무 섹션 -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">CORE BUSINESS</span>
+          <h2>국민의 일상을 지키는 3가지 약속</h2>
+          <p>언제 어디서나 누구나 누릴 수 있는 우정사업본부의 주요 업무를 소개합니다.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="주요 업무 선택">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="post">
+            <span class="tab-icon">✉️</span> 우편사업
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="bank">
+            <span class="tab-icon">🏦</span> 예금사업
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="insurance">
+            <span class="tab-icon">🛡️</span> 보험사업
+          </button>
+        </div>
+
+        <div class="tab-panels">
+          <div class="tab-panel active" id="panel-post" role="tabpanel">
+            <div class="panel-grid">
+              <div class="panel-summary">
+                <h3>대한민국 어디든 연결하는 보편적 우편 서비스</h3>
+                <p>
+                  도서·산간 지역을 포함한 전국 모든 국민에게 동일한 요금과 정성으로 우편물을 배달합니다.
+                  손편지 한 장부터 소중한 택배, 해외 가족에게 보내는 EMS까지 마음을 이어줍니다.
+                </p>
+                <ul class="check-list">
+                  <li><strong>국내우편:</strong> 일반우편, 등기우편, 내용증명, 준등기</li>
+                  <li><strong>우체국 택배:</strong> 방문접수, 창구접수, 당일/익일 특급</li>
+                  <li><strong>국제우편(EMS):</strong> 전 세계 100여 개국 신속 안전 배송</li>
+                </ul>
+              </div>
+              <div class="feature-cards">
+                <article class="mini-card">
+                  <h4>📮 등기·내용증명</h4>
+                  <p>중요한 서류와 마음을 배달 기록과 함께 정확히 전달합니다.</p>
+                </article>
+                <article class="mini-card">
+                  <h4>📦 우체국 택배</h4>
+                  <p>산지 직송 농수산물부터 생활 물품까지 정직하게 배송합니다.</p>
+                </article>
+                <article class="mini-card">
+                  <h4>✈️ 국제특송 EMS</h4>
+                  <p>해외 유학생과 가족, 기업을 잇는 든든한 글로벌 물류망입니다.</p>
+                </article>
+                <article class="mini-card">
+                  <h4>🛒 우체국 쇼핑</h4>
+                  <p>우리 농어촌의 땀방울이 담긴 특산물을 국민 식탁에 연결합니다.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="panel-bank" role="tabpanel">
+            <div class="panel-grid">
+              <div class="panel-summary">
+                <h3>국가가 전액 지급을 보장하는 가장 안전한 금융</h3>
+                <p>
+                  우체국 예금은 원금과 이자를 국가가 100% 보장합니다.
+                  시중 은행이 닿지 않는 농어촌과 어르신 곁에서도 늘 같은 자리를 지킵니다.
+                </p>
+                <ul class="check-list">
+                  <li><strong>예금·적금:</strong> 수시입출식, 정기예금, 청년·서민 우대 적금</li>
+                  <li><strong>디지털 금융:</strong> 잇다(Post) 뱅킹 앱, 큰글씨 모드 지원</li>
+                  <li><strong>생활 금융:</strong> 공과금 수납, 국고금 수납, 체크카드 서비스</li>
+                </ul>
+              </div>
+              <div class="feature-cards">
+                <article class="mini-card">
+                  <h4>🔒 100% 국가 지급보장</h4>
+                  <p>가입 금액 한도와 무관하게 국가가 예금 원리금을 전액 책임집니다.</p>
+                </article>
+                <article class="mini-card">
+                  <h4>📱 우체국 잇다 뱅킹</h4>
+                  <p>어르신도 쉽게 쓰는 큰글씨 화면과 간편인증으로 편리합니다.</p>
+                </article>
+                <article class="mini-card">
+                  <h4>🤝 서민·청년 지원</h4>
+                  <p>취약계층 우대금리와 수수료 면제로 따뜻한 금융을 실천합니다.</p>
+                </article>
+                <article class="mini-card">
+                  <h4>🌾 농어촌 금융 지킴이</h4>
+                  <p>전국 3,300여 개 우체국이 지역 주민의 금융 창구가 됩니다.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="panel-insurance" role="tabpanel">
+            <div class="panel-grid">
+              <div class="panel-summary">
+                <h3>국민의 삶과 건강을 지키는 국영 보험</h3>
+                <p>
+                  영리보다 국민 복지를 먼저 생각하는 국영 보험으로, 부담 없는 보험료와
+                  든든한 보장으로 가족의 내일을 함께 준비합니다.
+                </p>
+                <ul class="check-list">
+                  <li><strong>보장성 보험:</strong> 암보험, 건강보험, 실손의료비보험, 상해보험</li>
+                  <li><strong>노후·저축:</strong> 연금보험, 저축보험, 어린이보험</li>
+                  <li><strong>공익 보험:</strong> 취약계층을 위한 만원의 행복보험 등 지원</li>
+                </ul>
+              </div>
+              <div class="feature-cards">
+                <article class="mini-card">
+                  <h4>🏥 합리적 건강 보장</h4>
+                  <p>갑작스러운 질병과 상해에도 가계 부담을 덜어드립니다.</p>
+                </article>
+                <article class="mini-card">
+                  <h4>👶 생애주기별 설계</h4>
+                  <p>어린이부터 어르신까지 인생의 모든 순간을 든든히 지킵니다.</p>
+                </article>
+                <article class="mini-card">
+                  <h4>💛 공익보험 나눔</h4>
+                  <p>복지 사각지대에 놓인 이웃을 위한 따뜻한 안전망을 만듭니다.</p>
+                </article>
+                <article class="mini-card">
+                  <h4>⚡ 간편한 보험금 청구</h4>
+                  <p>모바일 앱과 가까운 우체국 창구에서 빠르게 청구할 수 있습니다.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 따뜻한 동행 (공익·혁신 서비스) -->
+    <section id="public-value" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">WARM COMPANION</span>
+          <h2>사람을 향한 우체국의 따뜻한 동행</h2>
+          <p>전국 집배원 네트워크와 새로운 기술이 만나 이웃의 삶을 더욱 안전하게 만듭니다.</p>
+        </div>
+
+        <div class="value-grid">
+          <article class="value-card">
+            <div class="value-icon">🏠</div>
+            <h3>복지등기 우편서비스</h3>
+            <p>
+              집배원이 위기가구 의심 세대에 복지 안내 등기우편을 전하며 안부를 살피고,
+              지자체와 연결해 소중한 생명을 지킵니다.
+            </p>
+            <span class="value-tag">이웃 살피기</span>
+          </article>
+
+          <article class="value-card">
+            <div class="value-icon">🌿</div>
+            <h3>친환경 그린 우체국</h3>
+            <p>
+              조용하고 깨끗한 전기차 배달 차량을 확대하고, 다회용 상자와 친환경 포장재로
+              다음 세대를 위한 푸른 지구를 지킵니다.
+            </p>
+            <span class="value-tag">함께하는 지구</span>
+          </article>
+
+          <article class="value-card">
+            <div class="value-icon">🤖</div>
+            <h3>사람 중심 스마트 물류</h3>
+            <p>
+              자동화 물류센터와 AI 물량 예측으로 집배원의 무거운 짐을 덜어드리고,
+              더 안전하고 정확한 배송 환경을 만듭니다.
+            </p>
+            <span class="value-tag">안전한 일터</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 주요 현황 통계 -->
+    <section id="stats" class="section stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <strong class="stat-num">3,300+</strong>
+            <span class="stat-label">전국 우리 동네 우체국</span>
+          </div>
+          <div class="stat-item">
+            <strong class="stat-num">100%</strong>
+            <span class="stat-label">예금·보험 국가 지급보장</span>
+          </div>
+          <div class="stat-item">
+            <strong class="stat-num">100+</strong>
+            <span class="stat-label">국제특송(EMS) 연결 국가</span>
+          </div>
+          <div class="stat-item">
+            <strong class="stat-num">1588-1300</strong>
+            <span class="stat-label">우체국 통합 고객센터</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 자주 묻는 질문 -->
+    <section id="faq" class="section">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-tag">FAQ</span>
+          <h2>국민이 자주 묻는 질문</h2>
+          <p>우체국 이용 시 궁금한 점을 알기 쉽게 정리했습니다.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>우체국 예금은 정말 금액 제한 없이 국가가 보장하나요?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                네, 맞습니다. 우체국 예금과 보험은 「우체국예금·보험에 관한 법률」에 따라
+                가입 금액과 관계없이 원금과 이자를 대한민국 정부가 전액 지급 보장합니다.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>우체국 운영시간은 어떻게 되나요?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                일반적으로 우편 창구는 평일 09:00 ~ 18:00, 금융(예금·보험) 창구는 평일 09:00 ~ 16:30까지 운영됩니다.
+                일부 우체국은 점심시간 교대근무 또는 탄력 운영을 시행하므로 방문 전 확인을 권장합니다.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>등기우편과 준등기의 차이점은 무엇인가요?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                등기우편은 수취인에게 직접 대면 배달하며 배달 기록이 남습니다. 반면 준등기는 접수부터 배달 완료까지
+                등기처럼 추적은 가능하지만, 수취인의 우편함에 투함하는 방식으로 요금이 더 저렴합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-logo">우정사업본부 KOREA POST</div>
+        <p class="footer-info">
+          세종특별자치시 도움5로 19 (어진동) | 우체국 콜센터: 1588-1300
+        </p>
+        <p class="footer-copy">
+          국민의 곁에서 언제나 따뜻한 안부를 전하는 우정사업본부 정보전달 포털입니다.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#story">집배원 이야기</a>
+        <a href="#services">주요 업무</a>
+        <a href="#faq">자주 묻는 질문</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 모달: 우리 동네 우체국 찾기 안내 -->
+  <div id="postModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modalTitle">우리 동네 우체국 안내</h3>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="닫기">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>지역을 선택하시면 대표 우체국 위치와 운영시간을 확인하실 수 있습니다.</p>
+        <div class="region-select-wrap">
+          <select id="regionSelect" aria-label="지역 선택">
+            <option value="seoul">서울특별시 (서울중앙우체국)</option>
+            <option value="sejong">세종특별자치시 (세종우체국)</option>
+            <option value="busan">부산광역시 (부산우체국)</option>
+            <option value="jeju">제주특별자치도 (제주우체국)</option>
+          </select>
+        </div>
+        <div id="regionInfo" class="region-info"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
